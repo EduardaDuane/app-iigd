@@ -1,0 +1,273 @@
+
+body {
+    margin: 0;
+    background-color: #000000;
+    font-family: "Bricolage Grotesque", sans-serif;
+    color: #fff;
+
+    /* Organiza o menu e o conteúdo lado a lado */
+    display: flex;
+}
+
+.container {
+    width: 240px;
+    height: 100vh;
+    background-color: #000000;
+    display: flex;
+    flex-direction: column;
+    padding: 25px 15px;
+    box-sizing: border-box;
+
+    /* Impede o menu de diminuir */
+    flex-shrink: 0;
+}
+
+.itens {
+    color: #fff;
+    text-decoration: none;
+    font-size: 15px;
+    padding: 10px;
+    border-radius: 8px;
+    margin-block: 20px;
+}
+
+.itens:hover {
+    background-color: #01617259;
+}
+
+.logo {
+    margin-right: 40px;
+    display: flex;
+}
+
+.paginainicial {
+    color: #fff;
+}
+
+/* CONTEÚDO PRINCIPAL */
+
+.pagina.inicial {
+    flex: 1;
+    padding: 40px;
+}
+
+/* CARD DA ESCALA */
+
+.cardescala {
+    background-color: rgb(255, 255, 255);
+    color: #000000;
+    border-radius: 25px;
+    margin-block: 25px;
+    padding: 15px;
+    width: 400px;
+}
+
+.cardsubtitulo, .cardtitulo, .cardtitulo2, .btnconfirmar {
+    display: flex;
+    margin-left: 20px;
+    box-sizing: border-box;
+    margin-block: 10px;
+}
+
+.cardsubtitulo {
+    color: gray;
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.cardtitulo {
+    color: #000000;
+    font-size: 40px;
+    font-style: bold;
+    font-family: bold, 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.cardtitulo2 {
+    color: #016b7eb7;
+    font-size: 20px;
+}
+
+.btnconfirmar {
+    background-color: #02458d;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 20px;
+}
+
+/* Muda a cor durante o clique */
+
+.btnconfirmar:hover {
+    background-color: #000000;
+}
+
+/* BOAS-VINDAS */
+
+.boasvindas {
+    font-size: 55px;
+    margin-block: 0px;
+}
+
+.boasvindas2 {
+    font-size: 20px;
+    padding: 0;
+}
+
+/* BOTÃO DE DEMANDAS */
+
+.btndemanda {
+    background-color: #f9fcf7;
+    color: #02458d;
+    padding: 10px 20px;
+    border: black;
+    cursor: pointer;
+    border-radius: 20px;
+    border-color: #000000;
+}
+
+/* Muda a cor durante o clique */
+
+.btndemanda:hover {
+    background-color: #141f83;
+    color: #f8f4f4;
+}
+
+/* CARD DAS DEMANDAS */
+
+.cardescala2 {
+    background-color: #02458d;
+    color: #f8f4f4;
+    border: #fff;
+    border-radius: 25px;
+    margin-block: 25px;
+    padding: 15px;
+    width: 400px;
+}
+
+.carddemanda, .carddemanda2, .carddemanda3, .btndemanda {
+    display: flex;
+    margin-left: 20px;
+    box-sizing: border-box;
+    margin-block: 10px;
+}
+
+.carddemanda {
+    color: rgb(10, 10, 10);
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.carddemanda2 {
+    color: #f5f1f1;
+    font-size: 40px;
+    font-style: bold;
+    font-family: bold, 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.carddemanda3 {
+    color: #80e2f3b7;
+    font-size: 20px;
+}
+
+/* ORGANIZAÇÃO DOS DOIS CARDS */
+
+.escalas {
+    display: flex;
+    justify-content: flex-start;
+    gap: 25px;
+}
+
+/* ==============================
+   PRÓXIMOS EVENTOS
+============================== */
+
+.eventos {
+    width: 100%;
+    margin-top: 35px;
+}
+
+.titulo-eventos {
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+
+.evento {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px 10px;
+    border-bottom: 1px solid #333;
+}
+
+.data-evento {
+    width: 55px;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.data-evento h1 {
+    font-size: 28px;
+    line-height: 1.2;
+}
+
+.data-evento span {
+    font-size: 13px;
+    color: #999;
+}
+
+.info-evento {
+    flex: 1;
+}
+
+.info-evento h3 {
+    font-size: 15px;
+    margin-bottom: 3px;
+}
+
+.info-evento p {
+    font-size: 14px;
+    color: #999;
+}
+
+.escalados {
+    border: 1px solid #fff;
+    border-radius: 20px;
+    padding: 3px 12px;
+    font-size: 12px;
+}
+
+/* ==============================
+   ÚLTIMO AVISO
+============================== */
+
+.ultimo-aviso {
+    width: 100%;
+    margin-top: 32px;
+}
+
+.ultimo-aviso h3 {
+    font-size: 18px;
+    margin-bottom: 16px;
+}
+
+.card-aviso {
+    background-color: #121212;
+    border: 1px solid #333;
+    border-radius: 14px;
+    padding: 18px;
+}
+
+.card-aviso h4 {
+    font-size: 15px;
+    margin-bottom: 3px;
+}
+
+.card-aviso p {
+    font-size: 13px;
+    color: #999;
+}
+.logo{
+    width:10px;
+    height: 50px;
+}
