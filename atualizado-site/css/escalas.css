@@ -1,0 +1,203 @@
+/* Estilos da página Escalas da Semana.
+   Vem DEPOIS do style.css, então só acrescenta e ajusta o necessário. */
+
+/* O menu lateral acompanha a rolagem */
+.container {
+    position: sticky;
+    top: 0;
+    align-self: flex-start;
+}
+
+/* Item da página atual no menu */
+.itens.ativo {
+    background-color: #01617259;
+}
+
+/* A coluna de conteúdo precisa poder encolher */
+.pagina.inicial {
+    min-width: 0;
+}
+
+/* ==============================
+   PALCO COM ROLAGEM
+============================== */
+
+.palco {
+    position: relative;
+    margin-top: 20px;
+}
+
+/* Tela que fica parada enquanto você rola */
+.tela {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: hidden;
+    background-color: #000000;
+}
+
+/* Cada colaborador */
+.pessoa {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px 10px 90px;
+    pointer-events: none;
+}
+
+.pessoa.ativo {
+    pointer-events: auto;
+}
+
+/* Foto (em preto e branco) */
+.fotopessoa {
+    justify-self: center;
+    width: min(100%, 340px);
+    aspect-ratio: 4 / 5;
+    border-radius: 25px;
+    overflow: hidden;
+    background-color: #121212;
+    border: 1px solid #333;
+}
+
+.fotopessoa img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top; /* mantém o topo da foto, para não cortar a cabeça */
+    display: block;
+}
+
+/* Card com nome, função e tarefas */
+.cardpessoa {
+    background-color: #121212;
+    border: 1px solid #333;
+    border-radius: 25px;
+    padding: 25px;
+}
+
+.nomepessoa {
+    font-size: 36px;
+    margin: 0;
+}
+
+.funcao {
+    color: #5b9bf0;
+    font-size: 18px;
+    margin-block: 6px 12px;
+}
+
+.sobre {
+    color: #bbb;
+    font-size: 15px;
+    margin: 0;
+}
+
+.tituloTarefas {
+    color: #5b9bf0;
+    font-size: 15px;
+    margin-block: 20px 6px;
+}
+
+.tarefas {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.tarefas li {
+    display: flex;
+    gap: 14px;
+    padding: 9px 0;
+    font-size: 15px;
+    border-top: 1px solid #333;
+}
+
+.tarefas li b {
+    min-width: 40px;
+}
+
+/* Botões numerados (azuis) */
+.navpessoas {
+    position: absolute;
+    bottom: 20px;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    z-index: 3;
+}
+
+.navpessoas button {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 2px solid #02458d;
+    background-color: transparent;
+    color: #fff;
+    font-family: inherit;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.navpessoas button:hover {
+    background-color: #141f83;
+}
+
+.navpessoas button[aria-current="true"] {
+    background-color: #02458d;
+    transform: scale(1.15);
+}
+
+/* Telas menores */
+@media (max-width: 900px) {
+    .pessoa {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        align-content: center;
+        padding-top: 10px;
+    }
+    .fotopessoa {
+        width: min(40vw, 170px);
+        aspect-ratio: 1;
+    }
+    .cardpessoa {
+        padding: 16px;
+    }
+    .nomepessoa {
+        font-size: 28px;
+    }
+}
+
+/* ==============================
+   ABERTURA (antes da primeira pessoa)
+============================== */
+
+.abertura {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-content: center;
+    text-align: center;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 20px 10px 90px;
+}
+
+.abertura h2 {
+    font-size: clamp(34px, 5vw, 56px);
+    line-height: 1.1;
+    margin: 0 0 18px;
+}
+
+.abertura p {
+    color: #5b9bf0;
+    font-size: 18px;
+    margin: 0;
+}
